@@ -3,6 +3,12 @@
 The rules live in `skills/seller-poa/SKILL.md`; this file keeps the history of how they came to
 be, so the skill itself stays lean.
 
+## 0.2.3 — no manifest warning in Cowork
+
+- **Removed the `$schema` line from `plugin.json`.** Cowork showed an "unrecognized key" warning
+  for it after install. The line was only an editor aid and was ignored when the plugin loaded;
+  nothing about how the skill works or the POA it builds changes.
+
 ## 0.2.2 — shorter file names
 
 - **The POA file name now uses the street address only.** The town, state, and ZIP code are
